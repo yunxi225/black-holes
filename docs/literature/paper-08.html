@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A generative model for Gaia astrometric orbit catalogs: selection functions for binary stars, giant planets, and compact object companions · Gaia 休眠黑洞</title><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header><div class="frame">
+<p class="brand"><a href="../index.html">Gaia 休眠黑洞科研知识库</a></p>
+<nav aria-label="站点导航"><a href="../index.html">科研总览</a><a href="../knowledge/index.html">理论知识</a><a href="index.html">文献库</a><a href="../methodology/index.html">研究方法</a><a href="../progress/index.html">科研进度</a></nav></div></header>
+<main class="frame" id="main"><h1>A generative model for Gaia astrometric orbit catalogs: selection functions for binary stars, giant planets, and compact object companions</h1><dl><dt>作者</dt><dd>El-Badry, Kareem and Lam, Casey and Holl, Berry and Halbwachs, Jean-Louis and Rix, Hans-Walter and Mazeh, Tsevi and Shahaf, Sahar</dd><dt>年份</dt><dd>2025</dd><dt>期刊 / 平台</dt><dd>PASP</dd><dt>主题</dt><dd>种群和选择效应</dd><dt>优先级</dt><dd>A</dd><dt>数据来源</dt><dd>Gaia DR3 扫描与 NSS</dd><dt>核心方法</dt><dd>逐历元沿扫描模拟与模型级联</dd><dt>图表入口</dt><dd>Fig.3; Section 4; Appendix A</dd></dl><p><a href="https://doi.org/10.33232/001c.125461">DOI 10.33232/001c.125461</a> · <a href="https://arxiv.org/abs/2411.00088">arXiv 2411.00088</a> · <a href="https://doi.org/10.33232/001c.125461">正式来源</a> · <a href="https://github.com/kareemelbadry/gaiamock">公开数据或代码</a></p><section aria-label="全文精读"><h1 id="el-badry-等-gaia-轨道目录生成模型">El-Badry 等 · Gaia 轨道目录生成模型</h1>
+<p>全文依据 <a href="https://arxiv.org/html/2411.00088">论文正文</a> §4.2–4.5、附录 A、式 (12)–(18)、Fig.3；<a href="https://github.com/kareemelbadry/gaiamock">公开代码</a>。</p>
+<p><strong>问题。</strong> 从模拟历元重建 Gaia 选择函数，判断同一个物理双星为何可能被分配到单星、加速度或完整轨道解。沿扫描位移只测一维，扫描角和相位覆盖决定可辨识度。</p>
+<p><strong>样本与处理。</strong> 论文使用 DR3 风格扫描和误差建模；先拟合 5 参数单星，再比较 9 参数和 7 参数加速度模型，最后对未获接受解的源拟合轨道。§4.2 式 (12)/(13) 用加速度显著性、F2 及视差显著性，§4.3 式 (14)–(16) 用 Thiele–Innes 元素构造沿扫描模型，给定 P、e、相位后部分参数线性，非线性部分需查别名。式 (17) 的 <span class="math">\(s_{orb}=a_0/\sigma_{a_0}\)</span> 无量纲，式 (18) 是初筛，完整后处理见 §4.5。</p>
+<p><strong>图解。</strong> Fig.3 横轴观测时间，上图示范历元平均 AL 位移（mas）；其下是单星、恒加速、变加速、开普勒模型残差。输入 P=902 d、e=0.5、距离 400 pc 的合成示例说明级联会在可拟合轨道之前接受加速度。所需输入包括 sky position、扫描角、时间、噪声、星等、通量比和双星参数。按固定 seed 重跑单源，比较各拟合残差和最终分类。公开代码需锁定 commit，并检查其数据目录。</p>
+<p><strong>结论与边界。</strong> 可用小批量注入验证 P、距离与天区响应。作者全目录模拟约 5000 CPU 小时，涉及大样本和历史数据处理近似；小规模实验只能验证局部回收，DR4 正式数据须重新标定。</p>
+</section><aside class="related" aria-label="相关内容"><a href="../knowledge/selection.html">相关理论</a><a href="paper-05.html">相关论文</a><a href="../methodology/roadmap.html">相关研究方法</a></aside></main>
+<footer class="frame"><a href="../index.html">返回科研总览</a></footer></body></html>

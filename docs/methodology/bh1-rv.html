@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首项复现 · Gaia BH1 的 RV 与最低伴星质量 · Gaia 休眠黑洞</title><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header><div class="frame">
+<p class="brand"><a href="../index.html">Gaia 休眠黑洞科研知识库</a></p>
+<nav aria-label="站点导航"><a href="../index.html">科研总览</a><a href="../knowledge/index.html">理论知识</a><a href="../literature/index.html">文献库</a><a href="index.html">研究方法</a><a href="../progress/index.html">科研进度</a></nav></div></header>
+<main class="frame" id="main"><h1 id="首项复现-gaia-bh1-的-rv-与最低伴星质量">首项复现 · Gaia BH1 的 RV 与最低伴星质量</h1>
+<p>目标复现 BH1 发现论文 Fig.2 的 RV 走势及 Fig.4 的 RV-only 质量下限，联合作为可独立验收的起点。来源为 <a href="https://doi.org/10.1093/mnras/stac3140">El-Badry et al. §3、§4.3、Table 1、App. D Table D1</a>。原始光谱按论文 Data Availability 联系作者。</p>
+<div class="table-scroll"><table><thead>
+<tr>
+  <th>字段</th>
+  <th>单位或约定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>epoch</td>
+  <td>HJD UTC，中曝光时刻</td>
+</tr>
+<tr>
+  <td>radial_velocity / sigma</td>
+  <td>km/s，日心参考系；原表不确定度含波长定标</td>
+</tr>
+<tr>
+  <td>instrument</td>
+  <td>保持原表，区分 LAMOST 与后随仪器</td>
+</tr>
+<tr>
+  <td>source_id</td>
+  <td>4373465352415301632，以字符串或 int64 保存</td>
+</tr>
+<tr>
+  <td>M1</td>
+  <td>太阳质量，Table 1 的可见星估计及误差</td>
+</tr>
+</tbody>
+</table></div><ol>
+<li>双人或两次独立转录检查 D1，记录文章版本、页码、观测条数、仪器及缺测。全样本先拟合，再分别移除早期低精度观测和单台仪器做敏感性检验。</li>
+<li>用 SciPy 解 <span class="math">\(E-e\sin E=2\pi(t-T_p)/P\)</span>，求真近点角 <span class="math">\(\nu=2\operatorname{atan2}(\sqrt{1+e}\sin(E/2),\sqrt{1-e}\cos(E/2))\)</span>。速度 <span class="math">\(v=\gamma+K[\cos(\nu+\omega)+e\cos\omega]\)</span>。P 与 <span class="math">\(T_p\)</span> 用天；速度用 km/s，正负号依原表。发布版本比较前避免混用 HJD UTC 和 BJD TDB。</li>
+<li>用 NumPy/SciPy 做按误差加权的多起点拟合，先以论文参数初始化验算，再按周期网格检查别名。可加入仪器 offset（固定一个参考零点）与 jitter，报告是否可辨识，保留基线模型。保存输入及配置、随机种子和诊断图。</li>
+<li>由拟合分布和可见星质量传播至 <span class="math">\(f=PK^3(1-e^2)^{3/2}/(2\pi G)\)</span>，取 <span class="math">\(i=90^\circ\)</span> 数值解伴星下限。联合解比较另做，须取 NSS 协方差及正确轨道零点，不能把论文联合约束循环当验证。</li>
+<li>用 Matplotlib 出时间序列、相位折叠图及残差，各仪器标色，近星点局部放大。用 Astropy units 检查单位，以确定性数学特例测试相位与质量式。</li>
+<li>对照论文 Table 1 RV-only 列与 Fig.4 的质量范围，预先登记判据为误差区间相容且残差无显著相位/固定仪器结构。联合 P≈185.59 d、e≈0.451、K≈67 km/s 仅作量级检查。长基线、仪器零点、先验和抽样方法差异逐项追溯。当前仅设计流程。</li>
+</ol>
+<aside class="related" aria-label="相关内容"><a href="../knowledge/photocentre.html">相关理论</a><a href="../literature/paper-01.html">相关论文</a><a href="roadmap.html">相关研究方法</a></aside></main>
+<footer class="frame"><a href="../index.html">返回科研总览</a></footer></body></html>

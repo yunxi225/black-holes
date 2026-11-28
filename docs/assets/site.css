@@ -1,0 +1,14 @@
+:root{color-scheme:light;--ink:#18263a;--muted:#516279;--line:#dce5ee;--tint:#f2f6fb;--blue:#225a97}
+*{box-sizing:border-box}body{margin:0;background:white;color:var(--ink);font:16px/1.7 "Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}.frame{width:min(calc(100% - 2rem),70rem);margin-inline:auto}
+header{background:var(--tint);border-bottom:1px solid var(--line);padding:.9rem 0}.brand{margin:0 0 .3rem;font-weight:700}.brand a{color:var(--ink);text-decoration:none}
+nav,.filters,.related{display:flex;gap:.6rem 1.15rem;flex-wrap:wrap;align-items:center}main{padding:1.4rem 0 2rem}footer{border-top:1px solid var(--line);padding:1rem 0 2rem}
+h1,h2,h3{line-height:1.28;overflow-wrap:anywhere}h1{font-size:clamp(1.75rem,5vw,2.65rem);margin:.35em 0 .5em}h2{font-size:1.34rem;margin:1.2em 0 .4em}
+a{color:var(--blue);text-underline-offset:.16em}:focus-visible{outline:2px solid var(--blue);outline-offset:.2em}
+section,details,.related{margin:1rem 0;border:1px solid var(--line);padding:.8rem 1rem;border-radius:.55rem}section h2:first-child{margin-top:0}.eyebrow{font-weight:650;color:#244a71}.muted,small,.unavailable{color:var(--muted)}
+.status-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}.status-grid section{margin:0;background:var(--tint)}summary{cursor:pointer;font-weight:650}
+.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid var(--line);padding:.55rem .65rem;vertical-align:top}th{background:var(--tint)}
+pre{overflow:auto;background:var(--tint);padding:.8rem;border-radius:.4rem}code{font-family:Consolas,monospace}img{height:auto;max-width:100%}
+dl{display:grid;grid-template-columns:minmax(7rem,10rem) minmax(0,1fr);gap:.35rem .8rem}dt{font-weight:650}dd{margin:0;overflow-wrap:anywhere}
+input,select,button{font:inherit;max-width:100%}input[type=search],select,button{color:inherit;border:1px solid #a8b9cc;border-radius:.35rem;padding:.3rem .55rem;background:white}
+.math{overflow-wrap:anywhere}div.math,mjx-container[display=true]{overflow-x:auto}.skip{position:absolute;inset-inline-start:-10000px}.skip:focus{inset-inline-start:1rem;background:white;padding:.5rem}.study-list li{margin:.4rem 0}[hidden]{display:none!important}
+@media(max-width:36rem){dl{grid-template-columns:1fr;gap:.12rem}dd{margin-bottom:.4rem}}

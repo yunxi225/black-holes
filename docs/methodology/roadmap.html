@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科研路线 · Gaia 休眠黑洞</title><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header><div class="frame">
+<p class="brand"><a href="../index.html">Gaia 休眠黑洞科研知识库</a></p>
+<nav aria-label="站点导航"><a href="../index.html">科研总览</a><a href="../knowledge/index.html">理论知识</a><a href="../literature/index.html">文献库</a><a href="index.html">研究方法</a><a href="../progress/index.html">科研进度</a></nav></div></header>
+<main class="frame" id="main"><details class="toc"><summary>本页目录</summary><ul><li><a href="#%E5%8F%AF%E4%BB%A5%E7%8E%B0%E5%9C%A8%E5%81%9A%E7%9A%84%E7%A0%94%E7%A9%B6">可以现在做的研究</a></li><li><a href="#dr4-%E7%8A%B6%E6%80%81%E5%8F%8A%E4%BE%9D%E8%B5%96">DR4 状态及依赖</a></li><li><a href="#%E5%85%88%E5%90%8E%E9%A1%BA%E5%BA%8F">先后顺序</a></li></ul></details><h1 id="科研路线">科研路线</h1>
+<p>主线建议先把 <strong>Gaia DR3 休眠黑洞证据链和选择效应</strong> 做成可复现流程，以 BH1 RV 为第一项实验，再尝试小规模注入回收。长期科学问题是同一选择流程下，各形成模型能否同时解释轨道、质量、伴星性质和运动学，以及哪些处方最受数据约束。</p>
+<div class="table-scroll"><table><thead>
+<tr>
+  <th>候选方案</th>
+  <th>科学价值与创新</th>
+  <th>公开数据和方法</th>
+  <th>难度、资源与可复现性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A · BH1/BH2 RV 复现 + DR3 候选审计</td>
+  <td>检验轨道、质量下限、候选误判；可比较相位覆盖和筛选稳健性</td>
+  <td>论文 RV 表、DR3 NSS、Müller-Horn CDS/Zenodo；独立后随可用性逐源查</td>
+  <td>低到中，普通电脑，公开表可复算，推荐本科起点</td>
+</tr>
+<tr>
+  <td>B · 局部选择函数与注入回收</td>
+  <td>定量测 period/distance/sky 与目录分类对样本的影响</td>
+  <td>gaiamock 与公开 DR3；先锁定版本、模拟网格、参数与随机种子</td>
+  <td>中，先从单源再小批量；避免全目录成本和外推</td>
+</tr>
+<tr>
+  <td>C · 形成模型的多维总体检验</td>
+  <td>检验 CE、kick、质量转移与星团条件，科学潜力高</td>
+  <td>现有文章对照总体和候选；需要可追溯模拟产物、更大确认样本与 follow-up selection</td>
+  <td>高，先做两套现有模拟的局部比较；总体结论待数据和样本</td>
+</tr>
+</tbody>
+</table></div><h2 id="可以现在做的研究">可以现在做的研究</h2>
+<p>发现论文对已确认个体的动力学和排除普通发光伴星提供充分手段。DR3 的 34 个月产品已有 NSS 和部分时域内容。利用公开 RV 表进行独立质量下限复现，利用候选目录和 Simon 等的随访了解误判层级，随后复刻 Nagarajan Fig.2 等角振幅线与 gaiamock Fig.3 单源示例。样本在眼前可跑的是回收和偏差测试，模型通道比例、全银河形成率、kick/CE 联合约束仍需更大的统一确认样本。</p>
+<h2 id="dr4-状态及依赖">DR4 状态及依赖</h2>
+<p>截至 2026-11-28，ESA 11 月 26 日公告安排在 12 月 2 日揭晓 DR4；本轮未获得公开 DR4 星表。历史 Gaia 内容说明预计 66 个月，包含历元天体测量及扩展 NSS 等产品，实际字段、可访问接口、处理和选择阈值须以发布版本核验。本轮 Cosmos 内容页面访问受限，日期由 ESA 公告复核。BH3 使用单体预发布材料。DR4 到手后先取发布说明和数据字典，记录查询、版本、参考时标、坐标和表的主键，再决定有足够历元和 RV 证据的样本。<a href="https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data">ESA 公告</a> · <a href="https://www.cosmos.esa.int/web/gaia/dr4">DR4 内容</a> · <a href="https://gea.esac.esa.int/archive/">Gaia Archive</a></p>
+<h2 id="先后顺序">先后顺序</h2>
+<p><a href="../knowledge/photocentre.html">光心与质量函数</a> → <a href="bh1-rv.html">BH1 复现任务书</a> → BH2 长周期验证 → DR3 候选和误判审计 → <a href="../knowledge/selection.html">选择函数</a> → <a href="../knowledge/formation.html">形成与 natal kick</a> → 前向比较。研究声明须关联 <a href="evidence.html">证据表</a>。</p>
+<aside class="related" aria-label="相关内容"><a href="../knowledge/photocentre.html">相关理论</a><a href="../literature/paper-01.html">相关论文</a><a href="index.html">相关研究方法</a></aside></main>
+<footer class="frame"><a href="../index.html">返回科研总览</a></footer></body></html>

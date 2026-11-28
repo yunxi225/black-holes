@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>选择函数与空间运动 · Gaia 休眠黑洞</title><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header><div class="frame">
+<p class="brand"><a href="../index.html">Gaia 休眠黑洞科研知识库</a></p>
+<nav aria-label="站点导航"><a href="../index.html">科研总览</a><a href="index.html">理论知识</a><a href="../literature/index.html">文献库</a><a href="../methodology/index.html">研究方法</a><a href="../progress/index.html">科研进度</a></nav></div></header>
+<main class="frame" id="main"><details class="toc"><summary>本页目录</summary><ul><li><a href="#%E5%BF%85%E9%A1%BB%E6%8E%8C%E6%8F%A1">必须掌握</a></li><li><a href="#%E5%BB%BA%E8%AE%AE%E7%90%86%E8%A7%A3">建议理解</a></li><li><a href="#%E6%9A%82%E6%97%B6%E5%8F%AF%E4%BB%A5%E7%95%A5%E8%BF%87">暂时可以略过</a></li></ul></details><h1 id="选择函数与空间运动">选择函数与空间运动</h1>
+<h2 id="必须掌握">必须掌握</h2>
+<p>给定真实参数 <span class="math">\(\theta\)</span>、输出 <span class="math">\(y\)</span> 和进入样本事件 <span class="math">\(D\)</span>，<span class="math">\(p(y\mid D)\propto\int p(y,D\mid\theta)p(\theta)d\theta\)</span>。近似无测量散射时内禀分布乘以选择概率 <span class="math">\(S(\theta)\)</span>；有误差、假阳性或确认不齐时，保留观测响应和随访选择。尺度 <span class="math">\(a_0[mas]\propto P^{2/3}/d[kpc]\)</span>（固定质量与光通量时），但长周期可能被吸收到加速度或自行中。选择概率依亮度、天区、相位与目录筛选，零支持区域不能通过简单加权恢复。</p>
+<h2 id="建议理解">建议理解</h2>
+<p>用 Astropy 显式选择 ICRS→Galactocentric 参数及太阳位置/速度。<span class="math">\(v_t[\mathrm{km/s}]=4.74047\,\mu[\mathrm{mas/yr}]\,d[\mathrm{kpc}]\)</span>，使用质心系统 RV；传播视差/自行协方差，低信噪视差用距离后验。改变银河势、太阳运动和参考框架作为敏感性测试。可用 ED-2 星流样本比较能量、角动量和金属丰度，同时检查场星对照。</p>
+<h2 id="暂时可以略过">暂时可以略过</h2>
+<p>层级 Poisson 点过程、通道混合比例和潜变量污染模型，先以受计算预算约束的扫描律注入回收建立支持域。<a href="../literature/paper-05.html">Nagarajan</a> · <a href="../literature/paper-03.html">BH3</a> · <a href="https://doi.org/10.1051/0004-6361/202450425">ED-2</a></p>
+<aside class="related" aria-label="相关内容"><a href="index.html">相关理论</a><a href="../literature/paper-05.html">相关论文</a><a href="../methodology/roadmap.html">相关研究方法</a></aside></main>
+<footer class="frame"><a href="../index.html">返回科研总览</a></footer></body></html>

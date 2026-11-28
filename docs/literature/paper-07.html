@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dormant black hole candidates from Gaia DR3 summary diagnostics · Gaia 休眠黑洞</title><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header><div class="frame">
+<p class="brand"><a href="../index.html">Gaia 休眠黑洞科研知识库</a></p>
+<nav aria-label="站点导航"><a href="../index.html">科研总览</a><a href="../knowledge/index.html">理论知识</a><a href="index.html">文献库</a><a href="../methodology/index.html">研究方法</a><a href="../progress/index.html">科研进度</a></nav></div></header>
+<main class="frame" id="main"><h1>Dormant black hole candidates from Gaia DR3 summary diagnostics</h1><dl><dt>作者</dt><dd>Müller-Horn, Johanna and Rix, Hans-Walter and El-Badry, Kareem and Pennell, Ben and Green, Matthew and Li, Jiadong and Seeburger, Rhys</dd><dt>年份</dt><dd>2026</dd><dt>期刊 / 平台</dt><dd>A&amp;A</dd><dt>主题</dt><dd>搜寻与轨道</dd><dt>优先级</dt><dd>A</dd><dt>数据来源</dt><dd>Gaia DR3 RUWE、RV 离散度</dd><dt>核心方法</dt><dd>summary 前向模拟和候选验证</dd><dt>图表入口</dt><dd>Figs.2,8,9; Appendix B</dd></dl><p><a href="https://doi.org/10.1051/0004-6361/202557587">DOI 10.1051/0004-6361/202557587</a> · <a href="https://arxiv.org/abs/2510.05982">arXiv 2510.05982</a> · <a href="https://doi.org/10.1051/0004-6361/202557587">正式来源</a> · <a href="https://zenodo.org/records/17271786">公开数据或代码</a></p><section aria-label="全文精读"><h1 id="müller-horn-利用-dr3-summary-diagnostics-搜寻候选">Müller-Horn · 利用 DR3 summary diagnostics 搜寻候选</h1>
+<p>全文依据 <a href="https://doi.org/10.1051/0004-6361/202557587">A&amp;A 709 A62</a> 的方法、验证、数据可用性和 Appendix B。</p>
+<p><strong>问题。</strong> 没有已发布完整轨道时，单星解 RUWE 与多次光谱的 RV 离散统计能否筛出大质量暗伴星。RUWE 衡量模型失配，RV 波动提供另一条运动证据。相关噪声、三合星、测光或光谱污染也能改变统计量。</p>
+<p><strong>数据和模型。</strong> 先处理有 DR3 RV 的 RGB 样本，以 Gaia XP、2MASS/WISE 测光和校准样本估计恒星性质，再用观测模拟把二体轨道映射到 RUWE 与 RV 散布。RUWE 为无量纲，RV 散布为速度；概率反演须保留周期（d）、质量（太阳质量）及先验间的退化。可由 <span class="math">\(K=2\pi a_1\sin i/[P\sqrt{1-e^2}]\)</span> 理解为何相同伴星质量的不同倾角/相位采样有不同回收率，该公式本身不直接给 summary 似然。</p>
+<p><strong>图和表。</strong> Fig.2将模型 RUWE 与已发表轨道源的目录 RUWE 对比，读对角线和散点偏离以评估系统误差；Fig.9 的周期与质量对照用有轨道子样本，必须保留其选择偏差。§4.4 和 Fig.8 对应 CDS/Zenodo 的 RGB 清表可按论文旗标重建 389 个重点候选，附录给 MS 样本（279 项）。复现时保存原表版本、质量与周期分布，列出已知对象恢复与漏检。BH3 长周期超出 DR3 能力是检验边界。</p>
+<p><strong>研究用途。</strong> 可以构建 DR3 审计和 RV 随访优先级；候选概率依赖先验和模型，确认需要独立 RV/光谱和轨道证据。<a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/709/A62">公开目录</a> · <a href="https://zenodo.org/records/17271786">Zenodo</a>。</p>
+</section><aside class="related" aria-label="相关内容"><a href="../knowledge/selection.html">相关理论</a><a href="paper-05.html">相关论文</a><a href="../methodology/roadmap.html">相关研究方法</a></aside></main>
+<footer class="frame"><a href="../index.html">返回科研总览</a></footer></body></html>
